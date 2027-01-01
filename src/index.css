@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-base: #12100e;
+  --bg-surface: #1c1917;
+  --bg-elevated: #26221f;
+  --border-subtle: #2f2a26;
+  --border-strong: #3f3833;
+  --text-primary: #f5f0eb;
+  --text-secondary: #b5aca4;
+  --text-muted: #8a8077;
+  --accent: #e57a84;
+  --accent-soft: rgba(229, 122, 132, 0.14);
+  --accent-hover: #f08d96;
+  --sage: #81b29a;
+  --sage-soft: rgba(129, 178, 154, 0.14);
+  --amber: #f2cc8f;
+  --amber-soft: rgba(242, 204, 143, 0.14);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-soft: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: none;
+    overflow-x: clip;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  select {
+    touch-action: manipulation;
+  }
+}
+
+.safe-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.safe-top {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+/* Smooth sheet animation — GPU composited only */
+@keyframes sheetSlideUp {
+  from {
+    transform: translate3d(0, 100%, 0);
+    opacity: 0.92;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pulseSoft {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+.animate-sheet-in {
+  animation: sheetSlideUp 280ms var(--ease-out-expo) both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 200ms var(--ease-out-expo) both;
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 1.2s var(--ease-in-out-soft) infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sheet-in,
+  .animate-fade-in,
+  .animate-pulse-soft {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
