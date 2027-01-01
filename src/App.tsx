@@ -155,7 +155,7 @@ export function App() {
 
   return (
     <div className="min-h-dvh bg-[var(--bg-base)] text-[var(--text-primary)]">
-      <header className="sticky top-0 z-20 flex h-[52px] items-center justify-between border-b border-[var(--border-subtle)]/70 bg-[var(--bg-base)]/98 px-4 safe-top">
+      <header className="sticky top-0 z-20 flex h-[52px] items-center justify-between border-b border-[var(--border-subtle)]/70 bg-[var(--bg-base)] px-4 safe-top">
         <div className="mx-auto flex w-full max-w-lg items-center justify-between">
           <div className="flex items-baseline gap-2">
             <h1 className="text-[19px] font-semibold tracking-[-0.02em] text-[var(--text-primary)]">

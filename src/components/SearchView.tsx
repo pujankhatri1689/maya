@@ -100,7 +100,7 @@ export function SearchView({
   return (
     <div className="space-y-4">
       {/* Big Kotoba-style offline search bar */}
-      <div className="sticky top-[52px] z-20 -mx-4 bg-[var(--bg-base)]/98 px-4 pb-2 pt-2">
+      <div className="sticky top-[52px] z-20 -mx-4 bg-[var(--bg-base)] px-4 pb-2 pt-2">
         <div className="relative flex items-center">
           <Search
             className="pointer-events-none absolute left-3.5 h-[18px] w-[18px] text-[var(--text-muted)]"

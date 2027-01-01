@@ -272,14 +272,14 @@ export function PhraseSheet({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-black/65 backdrop-blur-[2px] animate-fade-in"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-black/65 backdrop-blur-[2px] overscroll-none touch-none animate-fade-in"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-label={entry.neText}
     >
       <div
-        className="max-h-[92dvh] w-full max-w-lg overflow-y-auto overscroll-contain rounded-t-3xl border-t border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 pb-8 pt-3 shadow-2xl animate-sheet-in no-scrollbar safe-bottom"
+        className="max-h-[92dvh] w-full max-w-lg overflow-y-auto overscroll-contain touch-pan-y rounded-t-3xl border-t border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 pb-8 pt-3 shadow-2xl animate-sheet-in no-scrollbar safe-bottom"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-[var(--border-strong)]" />

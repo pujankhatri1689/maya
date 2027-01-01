@@ -17,7 +17,7 @@ export function BottomNav({ active, savedCount, onSelect }: BottomNavProps) {
   return (
     <nav
       aria-label="Primary navigation"
-      className="fixed inset-x-0 bottom-0 z-30 border-t border-[var(--border-subtle)] bg-[var(--bg-base)]/98 safe-bottom"
+      className="fixed inset-x-0 bottom-0 z-30 border-t border-[var(--border-subtle)] bg-[var(--bg-base)] safe-bottom"
     >
       <div className="mx-auto flex max-w-lg items-center justify-around px-4 pt-2">
         {ITEMS.map(({ id, label, icon: Icon }) => {
